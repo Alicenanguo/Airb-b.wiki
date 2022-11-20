@@ -1,6 +1,7 @@
 ```
 store = {  
   session: {},
+
   spots: {
     allSpots: {
       [spotId]: {
@@ -19,17 +20,17 @@ store = {
   },
   },
 
-   reviews: {
-     spotReviews: {
-       [reviewId]: {
-          reviewData,
+  reviews: {
+    spotReviews: {
+      [reviewId]: {
+         reviewData,
          }
-        userReviews: {
-          userData,
+    userReviews: {
+         userData,
         },
-        ReviewImages: [imagesData],
+    ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
+    optionalOrderedList: [],
     }
 ```
  
